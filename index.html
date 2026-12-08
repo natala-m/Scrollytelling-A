@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Czystszy prąd, więcej spalin</title>
+
+  <!-- DM Sans: nowoczesna, wyjątkowo czytelna czcionka bezszeryfowa z pełnym wsparciem polskich znaków -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;1,9..40,400&display=swap" rel="stylesheet" />
+
+  <!-- Style strony -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ==================== EKRAN 1: CZYSTA STRONA TYTUŁOWA ==================== -->
+  <section class="hero-section">
+    <div class="hero-center">
+      <h1 class="hero-title">
+        <span class="line-cobalt">Czystszy prąd,</span><br />
+        <span class="line-orange">więcej spalin.</span>
+      </h1>
+
+      <p class="hero-deck">
+        Europa od trzech dekad skutecznie ogranicza emisje gazów cieplarnianych. Jeden sektor wciąż jednak działa w odwrotnym kierunku.
+      </p>
+
+      <a href="#scrolly" class="hero-cta">
+        <span>Rozpocznij</span>
+        <span aria-hidden="true">↓</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ==================== EKRANY 2–6: SCROLLYTELLING ==================== -->
+  <section id="scrolly" class="scrolly-section">
+    <div class="scrolly-container">
+
+      <!-- LEWA KOLUMNA: Karty narracyjne (tylko tekst ma lekką białą kartę) -->
+      <div class="scrolly-narrative">
+
+        <!-- KROK 2 (Setup) -->
+        <article class="step is-active" data-step="2">
+          <div class="step-card">
+            <p class="step-p">
+              Od 1990 roku łączne emisje gazów cieplarnianych w&nbsp;krajach Unii spadły o&nbsp;ponad jedną trzecią. Głównym motorem tej zmiany jest <span class="hl-cobalt">energetyka</span>.
+            </p>
+            <p class="step-p">
+              Stare elektrownie węglowe ustępują miejsca farmom wiatrowym oraz instalacjom fotowoltaicznym, które odpowiadają już za niemal połowę produkowanego prądu. Krzywa emisji w&nbsp;tym sektorze systematycznie opada z&nbsp;dekady na dekadę.
+            </p>
+          </div>
+        </article>
+
+        <!-- KROK 3A (Pozorny sukces) -->
+        <article class="step" data-step="3A">
+          <div class="step-card">
+            <p class="step-p">
+              Patrząc wyłącznie na bilans energetyczny, europejska transformacja klimatyczna wygląda na podręcznikowy sukces. Czyste technologie stają się coraz tańsze, a&nbsp;kolejne państwa członkowskie zamykają ostatnie bloki węglowe.
+            </p>
+          </div>
+        </article>
+
+        <!-- KROK 3B (Punkt zwrotny – zapowiedź drugiej krzywej) -->
+        <article class="step" data-step="3B">
+          <div class="step-card">
+            <p class="step-p">
+              Jednak ogólne tempo spadku emisji w&nbsp;całej Unii wyraźnie wyhamowało.
+            </p>
+            <p class="step-turning-point">
+              Aby zrozumieć, dlaczego tak się dzieje, trzeba nałożyć na ten wykres <span class="hl-orange">drugą krzywą</span>.
+            </p>
+          </div>
+        </article>
+
+        <!-- KROK 4 (Conflict) -->
+        <article class="step" data-step="4">
+          <div class="step-card">
+            <p class="step-p">
+              Podczas gdy <span class="hl-cobalt">energetyka</span> skutecznie ograniczała emisje, <span class="hl-orange">transport drogowy</span> zwiększył je o&nbsp;niemal jedną czwartą względem 1990 roku.
+            </p>
+            <p class="step-p">
+              Dwie linie, które jeszcze niedawno biegły blisko siebie, dziś drastycznie się rozchodzą. Transport stał się jedynym dużym sektorem gospodarki, którego ślad węglowy rośnie, niwelując znaczną część postępu wypracowanego przez zieloną energię.
+            </p>
+          </div>
+        </article>
+
+        <!-- KROK 5A (Pauza narracyjna – chwila na zastanowienie) -->
+        <article class="step step-pause" data-step="5A">
+          <div class="pause-inner">
+            <h2 class="pause-question">Skąd bierze się ten niepokojący wzrost?</h2>
+            <span class="pause-rule" aria-hidden="true"></span>
+          </div>
+        </article>
+
+        <!-- KROK 5B (Zoom na detale) -->
+        <article class="step" data-step="5B">
+          <div class="step-card">
+            <p class="step-p">
+              Głównym źródłem emisji w&nbsp;transporcie drogowym są <span class="hl-orange">samochody osobowe</span> – odpowiadają za ponad połowę tej puli. Drugie miejsce zajmują ciężarówki i&nbsp;auta dostawcze, napędzane dynamicznym rozwojem handlu.
+            </p>
+            <p class="step-p">
+              Choć współczesne silniki są oszczędniejsze niż dekadę temu, Europejczycy kupują większe auta i&nbsp;pokonują nimi dłuższe dystanse.
+            </p>
+          </div>
+        </article>
+
+        <!-- KROK 6 (Resolution – liderzy) -->
+        <article class="step" data-step="6">
+          <div class="step-card">
+            <p class="step-p">
+              Przełamanie tego negatywnego trendu jest jednak możliwe, co pokazują dane ze <span class="hl-cobalt">Szwecji i&nbsp;Danii</span>. Oba kraje odnotowały spadek emisji z&nbsp;transportu mimo stabilnego wzrostu gospodarczego.
+            </p>
+            <p class="step-p">
+              Kluczem do sukcesu okazało się połączenie wyższych podatków od aut spalinowych, szybkiej rozbudowy sieci ładowarek oraz konsekwentnych inwestycji w&nbsp;punktualny transport publiczny.
+            </p>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- PRAWA KOLUMNA: Wykres bezpośrednio na papierowym tle (ZERO ramek) -->
+      <aside id="scrolly-graphic" class="scrolly-graphic" aria-live="polite">
+        <div class="chart-shell">
+          <div class="chart-top">
+            <p id="chart-caption" class="chart-caption">Emisje z sektora energetycznego</p>
+            <span id="chart-unit" class="chart-unit">Indeks, 1990 = 100</span>
+          </div>
+
+          <div class="chart-stage">
+            <!-- SCENA A: Wykres liniowy (Kroki 2, 3, 4, 5A) -->
+            <svg id="scene-a" class="scene-svg is-visible" viewBox="0 0 760 500" role="img" aria-label="Wykres zmian emisji w energetyce i transporcie drogowym">
+              <defs>
+                <linearGradient id="energy-area-grad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.20" />
+                  <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0.02" />
+                </linearGradient>
+                <linearGradient id="divergence-ribbon" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#D95D24" stop-opacity="0.22" />
+                  <stop offset="100%" stop-color="#D95D24" stop-opacity="0.05" />
+                </linearGradient>
+              </defs>
+              <g id="scene-a-grid"></g>
+              <line id="baseline-100" x1="48" y1="0" x2="608" y2="0" stroke="#57534E" stroke-width="2" stroke-dasharray="6 5" opacity="0" class="svg-fade" />
+              <path id="energy-area" fill="url(#energy-area-grad)" opacity="1" class="svg-fade"></path>
+              <path id="scene-a-divergence" fill="url(#divergence-ribbon)" opacity="0" class="svg-fade"></path>
+              <path id="line-energy" fill="none" stroke="#1D4ED8" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" class="line-draw"></path>
+              <path id="line-transport" fill="none" stroke="#D95D24" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" class="line-draw"></path>
+              <g id="label-energy"></g>
+              <g id="label-transport" opacity="0" class="svg-fade"></g>
+              <g id="callout-step3" opacity="0" class="svg-fade"></g>
+              <g id="scene-a-hits"></g>
+            </svg>
+
+            <!-- SCENA B: Poziomy wykres słupkowy (Krok 5B) -->
+            <svg id="scene-b" class="scene-svg" viewBox="0 0 760 500" role="img" aria-label="Udział grup pojazdów w emisjach z transportu drogowego">
+              <g id="scene-b-content"></g>
+            </svg>
+
+            <!-- SCENA C: Rozbieżny wykres lollipop (Krok 6) -->
+            <svg id="scene-c" class="scene-svg" viewBox="0 0 760 500" role="img" aria-label="Zmiana emisji z transportu drogowego w wybranych krajach UE">
+              <g id="scene-c-content"></g>
+            </svg>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <!-- ==================== EKRAN 7: SPOKOJNE DOMKNIĘCIE (BEZ STOPKI) ==================== -->
+  <section class="closing-section">
+    <div class="closing-inner">
+      <div class="closing-metrics">
+        <div class="closing-metric">
+          <span class="closing-metric-value is-cobalt">−52%</span>
+          <span class="closing-metric-label">emisje z energetyki</span>
+        </div>
+        <div class="closing-metric">
+          <span class="closing-metric-value is-orange">+24%</span>
+          <span class="closing-metric-label">emisje z transportu drogowego</span>
+        </div>
+      </div>
+
+      <h2 class="closing-headline">
+        Historia europejskich emisji pokazuje wyraźnie, że sukces w jednej dziedzinie nie wystarczy.
+      </h2>
+
+      <p class="closing-body">
+        Czysty prąd w domowych gniazdkach nie zrównoważy stale rosnącego ruchu na europejskich drogach. Przyszłość polityki klimatycznej zależy dziś mniej od samych elektrowni, a znacznie bardziej od tego, jak Europejczycy będą się przemieszczać każdego dnia.
+      </p>
+    </div>
+  </section>
+
+  <!-- Tooltip -->
+  <div id="chart-tooltip" role="tooltip"></div>
+
+  <!-- Logika aplikacji i wykresów (100% Vanilla JS) -->
+  <script src="script.js" defer></script>
+</body>
+</html>
